@@ -1,5 +1,6 @@
 function nathanielside(){
     console.log("Du blir tatt inn i Nathaniel sin side nå")
+    console.log("Om du fortsatt ser dette er pcen eller nettet ditt veldig treigt")
 }
 function darkmode(){
     var element = document.body
