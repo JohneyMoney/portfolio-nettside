@@ -1,3 +1,7 @@
+let c = 0;
+let ci = 0;
+let cd = 0;
+
 function inc() {
     c = (c >= 10) ? 0 : c + 1; 
     ci = (ci >= 10) ? 0 : ci + 1; 
