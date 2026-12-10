@@ -7,24 +7,22 @@ function darkmode(){
     element.classList.toggle("dark-mode")
     localStorage.setItem("tema", element.classList.contains("dark-mode") ? "dark" : "light")
 }
-if (localStorage.getItem("tema") === "dark") {
-    document.body.classList.add("dark-mode")
-}
-
-const button = document.getElementById("dark-mode");
-
-// Apply saved theme on page load
-if (localStorage.getItem("tema") === "dark") {
+// Bruk lagret tema når siden lastes
+if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("dark-mode");
 }
 
-button.addEventListener("click", function () {
-  document.body.classList.toggle("dark-mode");
+const button = document.getElementById("themeToggle");
 
-  // Save preference
-  if (document.body.classList.contains("dark-mode")) {
-    localStorage.setItem("theme", "dark");
-  } else {
-    localStorage.setItem("theme", "light");
-  }
-});
+// Bare hvis knappen finnes på denne siden
+if (button) {
+  button.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+  });
+}
