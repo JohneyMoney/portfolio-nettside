@@ -14,7 +14,7 @@ if (localStorage.getItem("tema") === "dark") {
 const button = document.getElementById("dark-mode");
 
 // Apply saved theme on page load
-if (localStorage.getItem("theme") === "dark") {
+if (localStorage.getItem("tema") === "dark") {
   document.body.classList.add("dark-mode");
 }
 
