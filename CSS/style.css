@@ -19,6 +19,10 @@ header{
     margin-left: auto;
 }
 
+#Tel{
+    color: white;
+}
+
 #littommegselv{
     display: flex;
     flex-wrap: wrap;
