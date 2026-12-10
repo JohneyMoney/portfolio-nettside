@@ -13,7 +13,7 @@ header{
 }
 
 #tommeloppbilde{
-    height:max-content;
+    height:500vw;
     width: 100%;
     flex-wrap: wrap;
     margin-left: auto;
