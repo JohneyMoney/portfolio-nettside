@@ -5,4 +5,5 @@ function nathanielside(){
 function darkmode(){
     var element = document.body
     element.classList.toggle("dark-mode")
+    localStorage.setItem("tema", element.classList.contains("dark-mode") ? "dark" : "light")
 }
