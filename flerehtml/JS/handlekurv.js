@@ -9,7 +9,6 @@ function inc() {
 }
 
 function update() {
-    incCount.textContent = ci; 
-    decCount.textContent = cd; 
-    count.textContent = c;     
+    document.getElementById("teller").textContent = c;
+    document.getElementById("incCount").textContent = ci;
 }
